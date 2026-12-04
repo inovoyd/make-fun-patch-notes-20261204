@@ -1,0 +1,5 @@
+entry.txt (169 chars, 171 bytes, one line, no trailing newline)
+md5:    8a5507170201366c1e0c3c9544b8e6f8
+sha256: 537dbdfd3713eff942413876e6c0e52fb2d9a80ae347744b064e021b1b5594f0
+run1.txt and run2.txt are byte-identical copies of the two verification runs (same hashes).
+/output/entry.txt from the same run has the identical hash.
